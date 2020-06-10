@@ -12,7 +12,7 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
 * **printed:** Jahr des Erstdrucks
 * **premiered:** Jahr bzw. Tag der ermittelten Erstaufführung (1xxx bzw. 1xxx-xx-xx)
 * **formalia:** Liste mit Formalia (ein Stichwort pro Zeile, etwa "Prosa", Blankvers", "Alexandriner")
-* **basedOn:** Angabe zu literarischen (meist wohl fremdsprachigen) Vorlagen, falls vorhanden.
+* **basedOn:** Liste mit literarischen (meist wohl fremdsprachigen) Vorlagen, falls vorhanden.
 * **dictionaries:**
   * **bibliographia:** Bibliographia dramatica et dramaticorum. {+ Abteilungs-, Band- und Seitenangabe}
   * **dramenlexikon:** [Dramenlexikon des 18. Jahrhunderts](https://de.wikipedia.org/wiki/Dramenlexikon_des_18._Jahrhunderts) (2001). {+ Seitenangabe}
@@ -35,3 +35,58 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
     * **gender:** Geschlecht der Figur (f, m, u)
     * **role:** gemeinsame Rollenbeschreibung (etwa "beider Kinder")
 * **setting:** Angabe zum Schauplatz, wenn möglich zitiert nach der Erstausgabe
+
+Zum Copy&Pasten:
+
+```YAML
+---
+slug: nachname-name-des-stuecks
+author:
+  name: Nachname, Vorname
+  pseudonym: Anonym
+  wikidata: Q1xxx
+title: Titel des Stücks
+subtitle: Ein ... in einem Aufzug
+numberOfScenes: 0
+created: 1xxx
+printed: 1xxx
+premiered: 1xxx-xx-xx
+formalia:
+  - Prosa/Blankvers/Alexandriner?
+basedOn:
+  - Autor: Titel (etc.).
+dictionaries:
+  - bibliographia: 2. Abteilung, Band xx, S. xx–yy
+  - dramenlexikon: S. xx
+  - kotzebue: S. xx–yy
+editions:
+  - title: "Ort: Verlag 1xxx"
+    url: https://books.google.com/books?id=XXXXXXXXXXXX&printsec=frontcover
+comments:
+  - Beispielkommentar mit [Link](https://URL).
+  - Kommentar Nr. 2.
+keywords:
+  - …
+ids:
+  dracor: ger000xxx
+  wikidata: Qxxx
+cast:
+  - name: Frau
+    role: seine Frau
+    gender: f
+  - name: Mann
+    role: ihr Mann
+    gender: m
+  - castGroup:
+    - name: Kind 1
+      gender: f
+    - name: Kind 2
+      gender: m
+      role: ihre Kinder
+  - name: Gruppe unbekannten Geschlechts
+    isGroup: true
+    gender: u
+setting: >
+  Beschreibung des Schauplatzes (meist unterhalb der cast list), falls vorhanden.
+---
+```
