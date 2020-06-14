@@ -28,7 +28,7 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
   * **isGroup:** (optional: "true", wenn es sich um eine Gruppe von Personen handelt)
   * **role:** Rollenbeschreibung (optional)
   * **gender:** Geschlecht der Figur (f, m, u)
-  * **castGroup:** (falls gemeinsame Rollenbeschreibung von Figuren)
+  * **group:** (falls gemeinsame Rollenbeschreibung von Figuren)
     * **name:** Name von Figur 1
     * **gender:** Geschlecht der Figur (f, m, u)
     * **name:** Name von Figur 2
@@ -54,16 +54,16 @@ premiered: 1xxx-xx-xx
 formalia:
   - Prosa/Blankvers/Alexandriner?
 basedOn:
-  - Autor: Titel (etc.).
+  - Autor, Titel (etc.).
 dictionaries:
-  - bibliographia: 2. Abteilung, Band xx, S. xx–yy
-  - dramenlexikon: S. xx
-  - kotzebue: S. xx–yy
+  bibliographia: 2. Abteilung, Band xx, S. xx–yy
+  dramenlexikon: S. xx
+  kotzebue: S. xx–yy
 editions:
   - title: "Ort: Verlag 1xxx"
     url: https://books.google.com/books?id=XXXXXXXXXXXX&printsec=frontcover
 comments:
-  - Beispielkommentar mit [Link](https://URL).
+  - Beispielkommentar mit [Link](https://example.org).
   - Kommentar Nr. 2.
 keywords:
   - …
@@ -77,16 +77,15 @@ cast:
   - name: Mann
     role: ihr Mann
     gender: m
-  - castGroup:
-    - name: Kind 1
-      gender: f
-    - name: Kind 2
-      gender: m
-      role: ihre Kinder
+  - group:
+      - name: Kind 1
+        gender: f
+      - name: Kind 2
+        gender: m
+    role: ihre Kinder
   - name: Gruppe unbekannten Geschlechts
     isGroup: true
     gender: u
 setting: >
   Beschreibung des Schauplatzes (meist unterhalb der cast list), falls vorhanden.
----
 ```
