@@ -20,7 +20,7 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
 * **editions:**
   * **title:** Verlagsort und Verlag, gefolgt vom Erscheinungsjahr (ggf. ergänzt um Seitenzahlen)
   * **url:** Link zu einer gescannten Version der jeweiligen Ausgabe (falls vorhanden, sonst leer)
-* **comment:** Liste mit Besonderheiten und anderen Kommentaren (ein Kommentar pro Zeile)
+* **comments:** Liste mit Besonderheiten und anderen Kommentaren (ein Kommentar pro Zeile)
 * **keywords:** Liste mit Stichwörtern (ein Stichwort pro Zeile)
 * **ids:** Identifier für DraCor und Wikidata, falls vorhanden
 * **cast:** Personenliste gemäß Personenverzeichnis, inkl. Rollenbeschreibung, falls vorhanden
