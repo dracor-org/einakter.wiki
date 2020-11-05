@@ -1,7 +1,7 @@
 Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/master/data.yaml) kurz erläutert:
 
-* **slug:** Names des Autors und Name des Einakters (in Kleinbuchstaben, Wörter verbunden mit Bindestrichen, wird als URL für die Einzelansicht benutzt)
-* **author:**
+* **slug:** Names des Autors und Name des Einakters (in Kleinbuchstaben, Umlaute aufgelöst, Wörter verbunden mit Bindestrichen, wird für die URL der Einzelansicht benutzt)
+* **author:** (Angabe mehrerer Autoren sind möglich)
   * **name:** Nachname, Vorname
   * **pseudonym:** Pseudonym, falls für den Erstdruck verwendet (die Angabe "Anonym" ist auch möglich)
   * **wikidata:** Wikidata-ID des Autors
@@ -14,7 +14,7 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
 * **formalia:** Liste mit Formalia (ein Stichwort pro Zeile, etwa "Prosa", Blankvers", "Alexandriner")
 * **basedOn:** Liste mit literarischen (meist wohl fremdsprachigen) Vorlagen, falls vorhanden.
 * **dictionaries:**
-  * **bibliographia:** Bibliographia dramatica et dramaticorum. {+ Abteilungs-, Band- und Seitenangabe}
+  * **bibliographia:** [Bibliographia dramatica et dramaticorum](https://www.degruyter.com/view/mvw/BDD-B). {+ Abteilungs-, Band- und Seitenangabe}
   * **dramenlexikon:** [Dramenlexikon des 18. Jahrhunderts](https://de.wikipedia.org/wiki/Dramenlexikon_des_18._Jahrhunderts) (2001). {+ Seitenangabe}
   * **kotzebue:** [Kotzebues Dramen – Ein Lexikon](https://de.wikipedia.org/wiki/Kotzebues_Dramen_–_Ein_Lexikon) (2011). {+ Seitenangabe}
 * **editions:**
@@ -40,7 +40,7 @@ Zum Copy&Pasten:
 
 ```YAML
 ---
-slug: nachname-name-des-stuecks
+slug: nachname-titel-des-stuecks
 author:
   name: Nachname, Vorname
   pseudonym: Anonym
