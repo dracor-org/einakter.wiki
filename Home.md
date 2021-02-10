@@ -1,7 +1,7 @@
 Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/master/data.yaml) kurz erläutert:
 
 * **slug:** Names des Autors und Name des Einakters (in Kleinbuchstaben, Umlaute aufgelöst, Wörter verbunden mit Bindestrichen, wird für die URL der Einzelansicht benutzt)
-* **author:** (Angabe mehrerer Autoren sind möglich)
+* **author:** (Angabe mehrerer Autoren ist möglich)
   * **name:** Nachname, Vorname
   * **pseudonym:** Pseudonym, falls für den Erstdruck verwendet (die Angabe "Anonym" ist auch möglich)
   * **wikidata:** Wikidata-ID des Autors
@@ -15,7 +15,9 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
 * **basedOn:** Liste mit literarischen (meist wohl fremdsprachigen) Vorlagen, falls vorhanden.
 * **dictionaries:**
   * **bibliographia:** [Bibliographia dramatica et dramaticorum](https://www.degruyter.com/view/mvw/BDD-B). {+ Abteilungs-, Band- und Seitenangabe}
+  * **corvey:** [Die Dramen der Fürstlichen Bibliothek Corvey, 1805–1832](https://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00040797-1) (2000). {+ Seitenangabe}
   * **dramenlexikon:** [Dramenlexikon des 18. Jahrhunderts](https://de.wikipedia.org/wiki/Dramenlexikon_des_18._Jahrhunderts) (2001). {+ Seitenangabe}
+  * **iffland:** [Ifflands Dramen – Ein Lexikon](http://d-nb.info/992367107) (2009). {+ Seitenangabe}
   * **kotzebue:** [Kotzebues Dramen – Ein Lexikon](https://de.wikipedia.org/wiki/Kotzebues_Dramen_–_Ein_Lexikon) (2011). {+ Seitenangabe}
 * **editions:**
   * **title:** Verlagsort und Verlag, gefolgt vom Erscheinungsjahr (ggf. ergänzt um Seitenzahlen)
@@ -57,7 +59,9 @@ basedOn:
   - Autor, Titel (etc.).
 dictionaries:
   bibliographia: 2. Abteilung, Band xx, S. xx–yy
-  dramenlexikon: S. xx
+  corvey: S. xx–yy
+  dramenlexikon: S. xx–yy
+  iffland: S. xx–yy
   kotzebue: S. xx–yy
 editions:
   - title: "Ort: Verlag 1xxx"
@@ -78,10 +82,10 @@ cast:
     role: ihr Mann
     gender: m
   - group:
-      - name: Kind 1
-        gender: f
-      - name: Kind 2
-        gender: m
+    - name: Kind 1
+      gender: f
+    - name: Kind 2
+      gender: m
     role: ihre Kinder
   - name: Gruppe unbekannten Geschlechts
     isGroup: true
