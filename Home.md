@@ -37,6 +37,8 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
     * **gender:** Geschlecht der Figur (f, m, u)
     * **role:** gemeinsame Rollenbeschreibung (etwa "beider Kinder")
 * **setting:** Angabe zum Schauplatz, wenn möglich zitiert nach der Erstausgabe
+* **location:**
+  * **wikidataId:** Wikidata-ID des Handlungsortes, falls angegeben
 
 Zum Copy&Pasten:
 
@@ -90,6 +92,8 @@ cast:
   - name: Gruppe unbekannten Geschlechts
     isGroup: true
     gender: u
-setting: >
+setting: >-
   Beschreibung des Schauplatzes (meist unterhalb der cast list), falls vorhanden.
+location:
+  wikidataId: Q1xxx
 ```
