@@ -24,7 +24,7 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
   * **url:** Link zu einer gescannten Version der jeweiligen Ausgabe (falls vorhanden, sonst leer)
 * **comments:** Liste mit Besonderheiten und anderen Kommentaren (ein Kommentar pro Zeile)
 * **keywords:** Liste mit Stichwörtern (ein Stichwort pro Zeile)
-* **ids:** Identifier für DraCor und Wikidata, falls vorhanden
+* **ids:** Identifier für DraCor, Wikidata und Weber-Gesamtausgabe, falls vorhanden
 * **cast:** Personenliste gemäß Personenverzeichnis, inkl. Rollenbeschreibung, falls vorhanden
   * **name:** Name der Figur
   * **isGroup:** (optional: "true", wenn es sich um eine Gruppe von Personen handelt)
@@ -76,6 +76,7 @@ keywords:
 ids:
   dracor: ger000xxx
   wikidata: Qxxx
+  weber: Axxxxxx
 cast:
   - name: Frau
     role: seine Frau
