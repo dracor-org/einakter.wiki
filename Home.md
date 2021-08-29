@@ -19,9 +19,11 @@ Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/mas
   * **dramenlexikon:** [Dramenlexikon des 18. Jahrhunderts](https://de.wikipedia.org/wiki/Dramenlexikon_des_18._Jahrhunderts) (2001). {+ Seitenangabe}
   * **iffland:** [Ifflands Dramen – Ein Lexikon](http://d-nb.info/992367107) (2009). {+ Seitenangabe}
   * **kotzebue:** [Kotzebues Dramen – Ein Lexikon](https://de.wikipedia.org/wiki/Kotzebues_Dramen_–_Ein_Lexikon) (2011). {+ Seitenangabe}
+  * **boerne:** [Ludwig Börne: Dramaturgische Blätter](https://archive.org/details/LudwigBrneSmtlicheSchriftenBd1/page/n231/mode/2up) (1818–1828). {+ Nr., Seitenangabe}
 * **editions:**
   * **title:** Verlagsort und Verlag, gefolgt vom Erscheinungsjahr (ggf. ergänzt um Seitenzahlen)
   * **url:** Link zu einer gescannten Version der jeweiligen Ausgabe (falls vorhanden, sonst leer)
+* **reviews:** Liste mit zeitgenössischen Besprechungen oder Erwähnungen (eine Besprechung pro Zeile)
 * **comments:** Liste mit Besonderheiten und anderen Kommentaren (ein Kommentar pro Zeile)
 * **keywords:** Liste mit Stichwörtern (ein Stichwort pro Zeile)
 * **ids:** Identifier für DraCor, Wikidata und Weber-Gesamtausgabe, falls vorhanden
@@ -65,9 +67,13 @@ dictionaries:
   dramenlexikon: S. xx–yy
   iffland: S. xx–yy
   kotzebue: S. xx–yy
+  boerne: Nr. xx, S. xx–yy
 editions:
   - title: "Ort: Verlag 1xxx"
     url: https://books.google.com/books?id=XXXXXXXXXXXX&printsec=frontcover
+reviews:
+  - Beispielbesprechung mit [Link](https://example.org).
+  - Besprechung Nr. 2.
 comments:
   - Beispielkommentar mit [Link](https://example.org).
   - Kommentar Nr. 2.
