@@ -1,4 +1,4 @@
-Die Datenfelder der [YAML-Datei](https://github.com/dracor-org/einakter/blob/master/data.yaml) kurz erläutert:
+Die Datenfelder der Datei ["data.yaml"](https://github.com/dracor-org/einakter/blob/master/data.yaml) kurz erläutert:
 
 * **slug:** Names des Autors und Name des Einakters (in Kleinbuchstaben, Umlaute aufgelöst, Wörter verbunden mit Bindestrichen, wird für die URL der Einzelansicht benutzt)
 * **author:** (Angabe mehrerer Autoren ist möglich)
@@ -103,4 +103,24 @@ setting: >-
   Beschreibung des Schauplatzes (meist unterhalb der cast list), falls vorhanden.
 location:
   wikidataId: Q1xxx
+```
+
+Zum Copy&Pasten für (meist aus dem Französischen) übersetzte Titel ("originals.yaml"):
+
+```YAML
+---
+slug: 
+author: (or authors)
+  name: 
+  wikidata: 
+title: 
+subtitle: 
+language: 
+created: 
+printed: 
+premiered: 
+fulltextUrl: 
+ids:
+  dracor: 
+  wikidata: 
 ```
