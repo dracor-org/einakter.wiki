@@ -109,7 +109,7 @@ Zum Copy&Pasten für (meist aus dem Französischen) übersetzte Titel ("original
 
 ```YAML
 ---
-slug: 
+id: 
 author: (or authors)
   name: 
   wikidata: 
