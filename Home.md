@@ -38,9 +38,10 @@ Die Datenfelder der Datei ["data.yaml"](https://github.com/dracor-org/einakter/b
     * **name:** Name von Figur 2
     * **gender:** Geschlecht der Figur (f, m, u)
     * **role:** gemeinsame Rollenbeschreibung (etwa "beider Kinder")
-* **setting:** Angabe zum Schauplatz, wenn möglich zitiert nach der Erstausgabe
-* **location:**
-  * **wikidataId:** Wikidata-ID des Handlungsortes, falls angegeben
+* **settings:**
+  * **description:** Angabe zum Schauplatz, wenn möglich zitiert nach der Erstausgabe
+  * **location:**
+    * **wikidataId:** Wikidata-ID des Handlungsortes, falls angegeben
 
 Zum Copy&Pasten:
 
@@ -99,10 +100,11 @@ cast:
   - name: Gruppe unbekannten Geschlechts
     isGroup: true
     gender: u
-setting: >-
-  Beschreibung des Schauplatzes (meist unterhalb der cast list), falls vorhanden.
-location:
-  wikidataId: Q1xxx
+settings:
+  - description: >-
+      Beschreibung des Schauplatzes (meist unterhalb der cast list), falls vorhanden.
+    location:
+      wikidataId: Q1xxx
 ```
 
 Zum Copy&Pasten für (meist aus dem Französischen) übersetzte Titel ("originals.yaml"):
